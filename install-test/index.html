@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self'; frame-src https://script.google.com https://*.googleusercontent.com; object-src 'none'; base-uri 'none'; form-action 'none'">
+<meta name="theme-color" content="#12171d">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="נגן DEV">
+<title>נגן תרגילים (DEV)</title>
+<!-- Source: the private exercise-player repo, web/install-test. Published by tools/publish_install_test.py; do not edit here. -->
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="icon-180.png">
+<link rel="icon" href="icon-192.png">
+<link rel="stylesheet" href="style.css">
+<script src="install.js" defer></script>
+</head>
+<body>
+<div id="installBar" class="bar" hidden>
+  <span class="bar-title">ניסוי התקנה (DEV)</span>
+  <button id="installBtn" type="button" hidden>התקנה</button>
+  <span id="iosHint" hidden>להתקנה: שיתוף ← הוספה למסך הבית</span>
+  <span id="infoHint" hidden>להתקנה: תפריט הדפדפן ← הוספה למסך הבית</span>
+  <button id="hideBar" type="button" aria-label="הסתר">✕</button>
+</div>
+<iframe id="app" src="https://script.google.com/macros/s/AKfycbx-YWk_lSzeritIMNaeNMv-1Nh_rYZOYEk9uoILd1lEDWfWDIPaBHWPcgiCHfsMptaN/exec" title="נגן תרגילים" allow="fullscreen; screen-wake-lock; autoplay; web-share; clipboard-write" allowfullscreen></iframe>
+</body>
+</html>
